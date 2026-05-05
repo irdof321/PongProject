@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>13</zoom_level>
+  <element>
+    <id>UMLSpecialState</id>
+    <coordinates>
+      <x>611</x>
+      <y>182</y>
+      <w>26</w>
+      <h>26</h>
+    </coordinates>
+    <panel_attributes>type=initial</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>572</x>
+      <y>325</y>
+      <w>117</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>MainMenu
+symbol=substate
+bg=yellow</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>611</x>
+      <y>182</y>
+      <w>130</w>
+      <h>169</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_MENU</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>572</x>
+      <y>494</y>
+      <w>117</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>PONG_INIT
+bg=yellow</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>611</x>
+      <y>364</y>
+      <w>130</w>
+      <h>156</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_START</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>338</x>
+      <y>559</y>
+      <w>130</w>
+      <h>104</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_SCORE</panel_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>338</x>
+      <y>676</y>
+      <w>338</w>
+      <h>91</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_TIME_START</panel_attributes>
+    <additional_attributes>10.0;30.0;10.0;50.0;240.0;50.0;240.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>546</x>
+      <y>637</y>
+      <w>169</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>TIMER_GAME
+bg=yellow</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>611</x>
+      <y>533</y>
+      <w>182</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_TIME_START</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>286</x>
+      <y>637</y>
+      <w>143</w>
+      <h>78</h>
+    </coordinates>
+    <panel_attributes>PONG_UPDATE
+symbol=substate
+bg=yellow</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>416</x>
+      <y>637</y>
+      <w>156</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_UPDATE</panel_attributes>
+    <additional_attributes>100.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>286</x>
+      <y>520</y>
+      <w>117</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>SCORE
+bg=yellow
+symbol=substate</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLSpecialState</id>
+    <coordinates>
+      <x>312</x>
+      <y>416</y>
+      <w>52</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>type=decision
+bg=black</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>325</x>
+      <y>338</y>
+      <w>273</w>
+      <h>104</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+[score = 5]
+EV_MENU</panel_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0;190.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>325</x>
+      <y>455</y>
+      <w>39</w>
+      <h>91</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>351</x>
+      <y>429</y>
+      <w>260</w>
+      <h>234</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+[else]
+EV_TIME_START</panel_attributes>
+    <additional_attributes>10.0;10.0;50.0;10.0;50.0;120.0;180.0;120.0;180.0;160.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>676</x>
+      <y>325</y>
+      <w>169</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_LEVEL</panel_attributes>
+    <additional_attributes>10.0;20.0;110.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>819</x>
+      <y>325</y>
+      <w>117</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>ST_LEVEL
+bg=yellow</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLActor</id>
+    <coordinates>
+      <x>338</x>
+      <y>130</y>
+      <w>78</w>
+      <h>143</h>
+    </coordinates>
+    <panel_attributes>Human
+bg=pink</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>403</x>
+      <y>169</y>
+      <w>247</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+Turn On</panel_attributes>
+    <additional_attributes>170.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>858</x>
+      <y>364</y>
+      <w>156</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_LEVEL_N</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLState</id>
+    <coordinates>
+      <x>819</x>
+      <y>455</y>
+      <w>117</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>ST_LEVEL_N
+bg=yellow</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>663</x>
+      <y>364</y>
+      <w>221</w>
+      <h>143</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_MENU</panel_attributes>
+    <additional_attributes>120.0;90.0;80.0;90.0;80.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>819</x>
+      <y>273</y>
+      <w>143</w>
+      <h>39</h>
+    </coordinates>
+    <panel_attributes>halign=center
+N = 1,2,3,4 
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>650</x>
+      <y>195</y>
+      <w>156</w>
+      <h>156</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+EV_SLEEP</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;80.0;100.0;80.0;100.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLSpecialState</id>
+    <coordinates>
+      <x>767</x>
+      <y>182</y>
+      <w>26</w>
+      <h>26</h>
+    </coordinates>
+    <panel_attributes>type=final</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

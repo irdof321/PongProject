@@ -1,0 +1,72 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\christop.grobety\Desktop\Pong_Project\pong\altium\pong2.PcbDoc
+Date     : 26.08.2020
+Time     : 16:57:32
+
+Processing Rule : Clearance Constraint (Gap=0.2mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.15mm) (Max=4mm) (Preferred=0.25mm) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.5mm) (Conductor Width=0.25mm) (Air Gap=0.25mm) (Entries=4) (Disabled)(All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=0.35mm) (Disabled)(All)
+Rule Violations :0
+
+Processing Rule : Acute Angle Constraint [Tracks Only] (Minimum=90.000) (All)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (116.195mm,25.705mm)(131.695mm,25.705mm) on Bottom Layer And Track (127.5mm,29.9mm)(131.695mm,25.705mm) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (46.6mm,66.8mm)(53mm,66.8mm) on Bottom Layer And Track (52.425mm,66.025mm)(53.1mm,66.7mm) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (52.8mm,52.7mm)(54.5mm,52.7mm) on Bottom Layer And Track (52.8mm,52.7mm)(61.25mm,44.25mm) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (87.258 < 90.000) Between Track (32.5mm,65.666mm)(32.5mm,68.81mm) on Bottom Layer And Track (32.678mm,65.675mm)(34.575mm,65.675mm) on Bottom Layer (Angle = 87.258)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (36.2mm,52.2mm)(37.3mm,51.1mm) on Bottom Layer And Track (36.2mm,52.2mm)(38.2mm,52.2mm) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (36.2mm,52.2mm)(38.2mm,52.2mm) on Bottom Layer And Track (37.2mm,53.2mm)(38.2mm,52.2mm) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.622 < 90.000) Between Track (34.6mm,53.2mm)(36.546mm,53.2mm) on Bottom Layer And Track (36.546mm,53mm)(36.546mm,53.2mm) on Bottom Layer (Angle = 45.622)
+   Violation between Acute Angle Constraint: (78.936 < 90.000) Track (14.45mm,86.9mm)(14.65mm,87.1mm) on Bottom Layer (Angle = 78.936)
+   Violation between Acute Angle Constraint: (89.768 < 90.000) Between Track (22.35mm,86.95mm)(25.6mm,86.95mm) on Bottom Layer And Track (22.3mm,84.3mm)(22.3mm,87mm) on Bottom Layer (Angle = 89.768)
+   Violation between Acute Angle Constraint: (70.571 < 90.000) Between Track (48.825mm,54.375mm)(48.9mm,54.3mm) on Bottom Layer And Track (48.9mm,54.5mm)(66.9mm,54.5mm) on Bottom Layer (Angle = 70.571)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (117.55mm,76.5mm)(121mm,79.95mm) on Top Layer And Track (117.55mm,76.5mm)(124.9mm,76.5mm) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (90.000 < 90.000) Between Track (22.3mm,88.6mm)(22.3mm,93.5mm) on Bottom Layer And Track (22.3mm,88.6mm)(22.4mm,88.7mm) on Bottom Layer (Angle = 90.000)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (35.75mm,66.7mm)(36.75mm,65.7mm) on Bottom Layer And Track (35.75mm,66.7mm)(36.9mm,66.7mm) on Bottom Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (38.339mm,49.7mm)(40.839mm,52.2mm) on Top Layer And Track (39.546mm,52.2mm)(40.839mm,52.2mm) on Top Layer (Angle = 45.000)
+   Violation between Acute Angle Constraint: (45.000 < 90.000) Between Track (64.8mm,67.6mm)(64.8mm,74.9mm) on Top Layer And Track (64.8mm,74.9mm)(66.3mm,73.4mm) on Top Layer (Angle = 45.000)
+Rule Violations :15
+
+Processing Rule : Hole Size Constraint (Min=0.15mm) (Max=3mm) (Disabled)(All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.25mm) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0mm) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0mm) (Disabled)(IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0mm) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mm) (Disabled)(All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (Disabled)(All)
+Rule Violations :0
+
+
+Violations Detected : 15
+Waived Violations : 0
+Time Elapsed        : 00:00:00

@@ -1,0 +1,7 @@
+/dist/
+/debug/
+/build/
+/altium/History/
+/altium/Project Logs for pong/
+/altium/__Previews/
+.DS_Store

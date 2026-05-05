@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=C1 Old Footprint=CAPACITOR 0603 REFLOW New Footprint=CAPACITOR 1608 REFLOW
+Change Component Footprint: Designator=C2 Old Footprint=CAPACITOR 0603 REFLOW New Footprint=CAPACITOR 1608 REFLOW
+Change Component Footprint: Designator=C3 Old Footprint=CAPACITOR 0603 REFLOW New Footprint=CAPACITOR 1608 REFLOW
+Added Room: Name=pong_schematic

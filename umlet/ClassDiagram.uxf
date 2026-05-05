@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.3.0">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>430</x>
+      <y>110</y>
+      <w>250</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>GameController
+--
+-TimerGame : Timer
+-
+--
+-GameController_update():void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>840</x>
+      <y>110</y>
+      <w>210</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>Data
+--
+-</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>670</x>
+      <y>180</y>
+      <w>190</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+-Pong: Data</panel_attributes>
+    <additional_attributes>170.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>330</x>
+      <y>510</y>
+      <w>210</w>
+      <h>170</h>
+    </coordinates>
+    <panel_attributes>Joystick
+--
+-Vx:uint16_t
+-Vy:uint16_t
+-PinX:uint16_t
+-PinY:uint16_t
+--
++Joystic_getX():direction
++Joystick_getY():direction
+-Joystick_update():void
+-Joystick_init():void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>210</x>
+      <y>770</y>
+      <w>200</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;enum&gt;&gt; direction
+--
++No
++Left
++Right
++Up
++Down
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>90</x>
+      <y>510</y>
+      <w>210</w>
+      <h>170</h>
+    </coordinates>
+    <panel_attributes>TouchPanel
+--
+-Vx:uint16_t
+-Vy:uint16_t
+-
+--
++TouchPanel_getX():direction
++TouchPanel_getY():direction
+-TouchPanel_update():void
+-TouchPanel_init():void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>370</x>
+      <y>670</y>
+      <w>30</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>260</x>
+      <y>670</y>
+      <w>30</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>130</x>
+      <y>160</y>
+      <w>320</w>
+      <h>370</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+-Touch:TouchPanel</panel_attributes>
+    <additional_attributes>10.0;350.0;10.0;10.0;300.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>350</x>
+      <y>190</y>
+      <w>110</w>
+      <h>340</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+-Joy;Joystick</panel_attributes>
+    <additional_attributes>10.0;320.0;10.0;10.0;70.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>1120</x>
+      <y>110</y>
+      <w>190</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>_:Event_
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLGeneric</id>
+    <coordinates>
+      <x>730</x>
+      <y>350</y>
+      <w>280</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>_:ADC_
+--
++ADC_init():void
++ADC_measure(channel:uint8_t):uint16_t
+bg=orange</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>

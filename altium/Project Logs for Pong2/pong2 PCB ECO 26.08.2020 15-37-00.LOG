@@ -1,0 +1,59 @@
+Added Component: Designator=M1(Rubber foot 3M SJ5008)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=M2(Rubber foot 3M SJ5008)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=M3(Rubber foot 3M SJ5008)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=M4(Rubber foot 3M SJ5008)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN1(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN2(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN3(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN4(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN5(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN6(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN7(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=PIN8(Test Point Vogt 1016L.68M)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=PIN1-1
+Added Pin To Net: NetName=VDD Pin=PIN2-1
+Added Pin To Net: NetName=NetLCD1_1 Pin=PIN3-1
+Added Pin To Net: NetName=NetLCD1_34 Pin=PIN4-1
+Added Pin To Net: NetName=NetR3_1 Pin=PIN5-1
+Added Pin To Net: NetName=NetJ4_2 Pin=PIN6-1
+Added Pin To Net: NetName=LEFT RIGHT Pin=PIN7-1
+Added Pin To Net: NetName=UP_DOWN Pin=PIN8-1
+Change Net Name : Old Net Name=NetR3_1 New Net Name=NetPIN5_1
+Added Member To Class: ClassName=pong_schematic Member=Component LCD1 LCD-NHD-2.4-240320SF
+Added Member To Class: ClassName=pong_schematic Member=Component M1 *
+Added Member To Class: ClassName=pong_schematic Member=Component M2 *
+Added Member To Class: ClassName=pong_schematic Member=Component M3 *
+Added Member To Class: ClassName=pong_schematic Member=Component M4 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN1 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN2 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN3 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN4 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN5 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN6 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN7 *
+Added Member To Class: ClassName=pong_schematic Member=Component PIN8 *
+Added Room: Name=pong_schematic
